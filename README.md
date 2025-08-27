@@ -1,10 +1,9 @@
-# CLUT_gen
+# CC_MDB_GUI
 
 ---
 This is workspace, is the sub-Project in CellCubes.
-A system for automating CLUT (color look up table).
+A system for MCU Driver Board.
 
-Here is the link of PJT memo : https://docs.google.com/presentation/d/1l6uX0eqAQQYrLMDQ9fH4RFiDb84Bq0mBtqkU07wjb-w/edit?usp=sharing
 
 # Target
 - Compact Designed GUI
@@ -15,11 +14,11 @@ Here is the link of PJT memo : https://docs.google.com/presentation/d/1l6uX0eqAQ
  - install uv [link](https://docs.astral.sh/uv/getting-started/installation/)
  - Clone this repo
  ```
-    git clone https://github.com/ianYuinCellcubes/CC_CLUT_gen.git
+    git clone https://github.com/Cellcubes/CC_MDB_GUI.git
  ```
- - move to CC_CLUT_gen
+ - move to CC_MDB_GUI
  ```
-    cd CC_CLUT_gen
+    cd CC_MDB_GUI
  ```
  - Configure using uv
  ```
